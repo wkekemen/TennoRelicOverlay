@@ -1,0 +1,5 @@
+{
+  "version": "1.1.0",
+  "sha256": "029c7c8f8c1e1e5a220b50eb9599eddd43fec756f182a3bde911fbca2bf2110f",
+  "notes": "Updates can now be installed from the dashboard. Fixes prices inflated by a single overpriced seller."
+}

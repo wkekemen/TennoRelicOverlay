@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "sha256": "0e8d3053318cb78e51780e0bf45fca6ec62166bdf5147aa48612bd0778fd1963",
-  "notes": "Remembered prices show instantly, plus sell-now prices, overlay size and opacity, start with Windows, platinum per hour, log export, scan reports and an uninstaller."
+  "version": "1.3.0",
+  "sha256": "4b615f89a193924aa67b67fdba295934ae6cfa523ed375d02e6213646db2e440",
+  "notes": "New tabs for parts in stock, sets, relics and live fissures with alerts. Set progress and price arrows on the overlay, plus colour themes, your own hotkeys, an earnings chart and backups."
 }

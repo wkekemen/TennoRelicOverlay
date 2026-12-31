@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "sha256": "35a9920cff54e9cd102e45d7d0e1c0e37cf3994c6ac6403b30548e4af7255f41",
-  "notes": "Side menu with icons, a new Home page, mods and arcanes, Prime Resurgence, invasions and Nightwave, where relics drop, whether refining pays, suggested sell prices, a setup check and bigger text."
+  "version": "1.6.0",
+  "sha256": "2bd4ab915c1fe1ecbd571d4a4279667b5462daa828c7865f6931c2316e0e451c",
+  "notes": "Updates itself: trades, relic rewards, Ducat Kiosk parts and levelled Primes. Also wishlist, pick keys, builds, mods to sell, search, Add many and a mini window."
 }

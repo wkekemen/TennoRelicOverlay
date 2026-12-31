@@ -1,5 +1,5 @@
 {
-  "version": "1.10.0",
-  "sha256": "4068a7c1dd17b7c03866192d975c2bc6e8c9878bb437851d30f51b38b86d695a",
-  "notes": "Your inventory as pictures with counts, a new look, scans that ask when something is unclear, relics you open are taken off, and ordinary blueprints are counted."
+  "version": "1.10.1",
+  "sha256": "b29f02ae355609a40dac83fe33888a1b7f337591e5415f3989148cea7bf7f2e2",
+  "notes": "Relics you don't own are no longer counted. Scroll through your relics once more to correct the ones that were."
 }

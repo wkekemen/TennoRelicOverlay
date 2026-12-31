@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
-  "sha256": "7988ef405a83ec1c19534d9368a2f10a6e95283aed993ba3b42a21296dec2087",
-  "notes": "Counts of resources are read correctly. New: What to open now, a simpler menu, more mods per look, and a note when something could not be read. Uses less memory after closing the window."
+  "version": "1.9.0",
+  "sha256": "340a1ec367f9a81ced51e22e68d0400297b0ccd3d2a1276f2ec4fa78654f8d41",
+  "notes": "Your counts now update by themselves when you open your inventory, relics, mods or the Ducat Kiosk. What is gone is taken out, and every scan can be undone."
 }

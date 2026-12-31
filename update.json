@@ -1,5 +1,5 @@
 {
-  "version": "1.10.1",
-  "sha256": "b29f02ae355609a40dac83fe33888a1b7f337591e5415f3989148cea7bf7f2e2",
-  "notes": "Relics you don't own are no longer counted. Scroll through your relics once more to correct the ones that were."
+  "version": "1.11.0",
+  "sha256": "4a720f997fa4ecb68a615e17a89b59b7913d3ea29f03ff75fa0efa47b4efe299",
+  "notes": "The app is now called TennoHud. The inventory counter also knows weapons, Warframes, companions, gear, decorations and cosmetics, and reads numbers in several ways. New: Copy inventory report under My items, Scans."
 }

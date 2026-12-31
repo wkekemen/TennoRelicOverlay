@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
-  "sha256": "2bd4ab915c1fe1ecbd571d4a4279667b5462daa828c7865f6931c2316e0e451c",
-  "notes": "Updates itself: trades, relic rewards, Ducat Kiosk parts and levelled Primes. Also wishlist, pick keys, builds, mods to sell, search, Add many and a mini window."
+  "version": "1.7.0",
+  "sha256": "9a7e22f21e27421c4e7605a71f7605a1f5c3cbb6d723f93747dc98d501086229",
+  "notes": "Reads your relics, mods, resources and Prime parts from the screen with F10. New Inventory tab with a crafting planner."
 }

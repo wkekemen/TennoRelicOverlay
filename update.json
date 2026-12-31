@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
-  "sha256": "4b615f89a193924aa67b67fdba295934ae6cfa523ed375d02e6213646db2e440",
-  "notes": "New tabs for parts in stock, sets, relics and live fissures with alerts. Set progress and price arrows on the overlay, plus colour themes, your own hotkeys, an earnings chart and backups."
+  "version": "1.4.0",
+  "sha256": "7686575c75b98515e0741d9320d88af737113973c22992e8cef48c7b678c0c7c",
+  "notes": "Giveaways tab with alerts, farm planner, your own relics, trade log, price graphs, weekly summary, vaulted filter, alerts by relic tier, a warning when there are few sellers, and a button to go back to the previous version."
 }

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "sha256": "029c7c8f8c1e1e5a220b50eb9599eddd43fec756f182a3bde911fbca2bf2110f",
-  "notes": "Updates can now be installed from the dashboard. Fixes prices inflated by a single overpriced seller."
+  "version": "1.2.0",
+  "sha256": "0e8d3053318cb78e51780e0bf45fca6ec62166bdf5147aa48612bd0778fd1963",
+  "notes": "Remembered prices show instantly, plus sell-now prices, overlay size and opacity, start with Windows, platinum per hour, log export, scan reports and an uninstaller."
 }

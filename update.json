@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "sha256": "7686575c75b98515e0741d9320d88af737113973c22992e8cef48c7b678c0c7c",
-  "notes": "Giveaways tab with alerts, farm planner, your own relics, trade log, price graphs, weekly summary, vaulted filter, alerts by relic tier, a warning when there are few sellers, and a button to go back to the previous version."
+  "version": "1.5.0",
+  "sha256": "35a9920cff54e9cd102e45d7d0e1c0e37cf3994c6ac6403b30548e4af7255f41",
+  "notes": "Side menu with icons, a new Home page, mods and arcanes, Prime Resurgence, invasions and Nightwave, where relics drop, whether refining pays, suggested sell prices, a setup check and bigger text."
 }

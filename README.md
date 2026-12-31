@@ -3,6 +3,8 @@
 A small Windows tray app for Warframe. It highlights the best Void Fissure reward the moment the cards appear, and keeps
 count of what you own by reading your inventory from the screen. Windows 10 (2004) or later, 64-bit.
 
+Website: https://wkekemen.github.io/TennoRelicOverlay/
+
 ## Install
 
 1. Download [TennoHud.zip](https://github.com/wkekemen/TennoRelicOverlay/raw/main/TennoHud.zip) and extract it.

@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
-  "sha256": "340a1ec367f9a81ced51e22e68d0400297b0ccd3d2a1276f2ec4fa78654f8d41",
-  "notes": "Your counts now update by themselves when you open your inventory, relics, mods or the Ducat Kiosk. What is gone is taken out, and every scan can be undone."
+  "version": "1.10.0",
+  "sha256": "4068a7c1dd17b7c03866192d975c2bc6e8c9878bb437851d30f51b38b86d695a",
+  "notes": "Your inventory as pictures with counts, a new look, scans that ask when something is unclear, relics you open are taken off, and ordinary blueprints are counted."
 }
